@@ -4,7 +4,7 @@ import {
   CallToolRequestSchema,
   ListToolsRequestSchema,
 } from "@modelcontextprotocol/sdk/types.js";
-import { Session, ToolResult } from "@snowfort/circuit-core";
+import { Session, ToolResult } from "@iflow-mcp/icefort-ai-circuit-core";
 import { WebDriver, WebLaunchOpts, WebSession } from "./web-driver.js";
 
 export class WebMCPServer {

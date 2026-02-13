@@ -1,5 +1,5 @@
 import { Browser, BrowserContext, Page, ConsoleMessage, Request } from "playwright-core";
-import { Driver, LaunchOpts, Session } from "@snowfort/circuit-core";
+import { Driver, LaunchOpts, Session } from "@iflow-mcp/icefort-ai-circuit-core";
 export interface WebLaunchOpts extends LaunchOpts {
     browser?: "chromium" | "firefox" | "webkit";
     headed?: boolean;

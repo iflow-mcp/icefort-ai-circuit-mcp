@@ -2,7 +2,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 // Apply buffer patch for Node.js v24 compatibility before any MCP imports
-require("@snowfort/circuit-core/buffer-patch.js");
+require("@iflow-mcp/icefort-ai-circuit-core/buffer-patch.js");
 const commander_1 = require("commander");
 const web_server_js_1 = require("./web-server.js");
 // Track server instance to handle cleanup

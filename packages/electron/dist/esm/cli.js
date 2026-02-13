@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Apply buffer patch for Node.js v24 compatibility before any MCP imports
-import "@snowfort/circuit-core/buffer-patch.js";
+import "@iflow-mcp/icefort-ai-circuit-core/buffer-patch.js";
 import { Command } from "commander";
 import { ElectronMCPServer } from "./electron-server.js";
 // Track server instance to handle cleanup

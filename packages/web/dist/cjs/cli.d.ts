@@ -1,3 +1,3 @@
 #!/usr/bin/env node
-import "@snowfort/circuit-core/buffer-patch.js";
+import "@iflow-mcp/icefort-ai-circuit-core/buffer-patch.js";
 //# sourceMappingURL=cli.d.ts.map

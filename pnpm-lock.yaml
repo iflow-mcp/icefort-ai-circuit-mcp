@@ -33,12 +33,12 @@ importers:
 
   packages/electron:
     dependencies:
+      '@iflow-mcp/icefort-ai-circuit-core':
+        specifier: workspace:*
+        version: link:../core
       '@modelcontextprotocol/sdk':
         specifier: ^1.0.0
         version: 1.13.3
-      '@snowfort/circuit-core':
-        specifier: workspace:*
-        version: link:../core
       commander:
         specifier: ^11.0.0
         version: 11.1.0
@@ -55,12 +55,12 @@ importers:
 
   packages/web:
     dependencies:
+      '@iflow-mcp/icefort-ai-circuit-core':
+        specifier: workspace:*
+        version: link:../core
       '@modelcontextprotocol/sdk':
         specifier: ^1.0.0
         version: 1.13.3
-      '@snowfort/circuit-core':
-        specifier: workspace:*
-        version: link:../core
       commander:
         specifier: ^11.0.0
         version: 11.1.0

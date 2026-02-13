@@ -1,5 +1,5 @@
 import { Browser, BrowserContext, Page, chromium, firefox, webkit, ConsoleMessage, Request, Response } from "playwright-core";
-import { Driver, LaunchOpts, Session } from "@snowfort/circuit-core";
+import { Driver, LaunchOpts, Session } from "@iflow-mcp/icefort-ai-circuit-core";
 import { randomUUID } from "crypto";
 
 export interface WebLaunchOpts extends LaunchOpts {

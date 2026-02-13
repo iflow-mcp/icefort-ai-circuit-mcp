@@ -4,7 +4,7 @@ import {
   CallToolRequestSchema,
   ListToolsRequestSchema,
 } from "@modelcontextprotocol/sdk/types.js";
-import { Session, ToolResult } from "@snowfort/circuit-core";
+import { Session, ToolResult } from "@iflow-mcp/icefort-ai-circuit-core";
 import { ElectronDriver, ElectronLaunchOpts, ElectronSession } from "./electron-driver.js";
 
 export class ElectronMCPServer {

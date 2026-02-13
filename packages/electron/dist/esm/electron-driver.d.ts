@@ -1,5 +1,5 @@
 import { ElectronApplication, Page, Request, ConsoleMessage } from "playwright-core";
-import { Driver, LaunchOpts, Session } from "@snowfort/circuit-core";
+import { Driver, LaunchOpts, Session } from "@iflow-mcp/icefort-ai-circuit-core";
 import { ChildProcess } from "child_process";
 export interface ElectronLaunchOpts extends LaunchOpts {
     app: string;
